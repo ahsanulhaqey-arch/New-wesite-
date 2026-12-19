@@ -1,0 +1,15 @@
+# Files Git should leave out of the repository.
+
+# Downloaded packages and build output (recreated by "npm install" and "npm run build")
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local settings that should never be published
+.env*
+.vercel
+.claude/
+.DS_Store
+*.log
